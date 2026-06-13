@@ -1,0 +1,8 @@
+Django>=4.2
+# Django REST Framework for API endpoints
+djangorestframework>=3.14
+# Token auth provided by DRF (rest_framework.authtoken)
+flake8>=6.0
+drf-spectacular>=0.27
+django-cors-headers>=4.0
+whitenoise>=6.5

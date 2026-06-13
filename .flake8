@@ -1,0 +1,5 @@
+[flake8]
+exclude = .venv,__pycache__,*/migrations/*
+max-line-length = 120
+# Ignore some stylistic rules for now so CI focuses on functional issues
+extend-ignore = E203, W503, W191, F401, E501, W391
