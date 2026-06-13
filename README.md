@@ -36,3 +36,4 @@ CI
 Notes
 - Checkout simulates payments (`mock_payment_success`) and assigns mock tracking IDs.
 - Vendors can view orders containing their products but cannot create or modify orders.
+# Ecommerce-website-
